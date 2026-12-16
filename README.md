@@ -1,4 +1,4 @@
-# Jack-in-a-Box | Rigid Body Dynamics
+# Jack-in-a-Box Simulator
 
 Tyler Moran · Northwestern University · ME 314 Machine Dynamics · December 2026
 
